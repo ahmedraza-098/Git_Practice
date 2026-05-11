@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f6f9;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+      padding:20px;
+    }
+
+    .contact-container{
+      width:100%;
+      max-width:1000px;
+      background:white;
+      border-radius:15px;
+      overflow:hidden;
+      display:flex;
+      flex-wrap:wrap;
+      box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .left-side{
+      flex:1;
+      background:#1877f2;
+      color:white;
+      padding:50px 40px;
+      min-width:300px;
+    }
+
+    .left-side h1{
+      font-size:40px;
+      margin-bottom:20px;
+    }
+
+    .left-side p{
+      font-size:18px;
+      line-height:1.7;
+      margin-bottom:25px;
+    }
+
+    .info{
+      margin-top:30px;
+    }
+
+    .info p{
+      margin-bottom:15px;
+      font-size:16px;
+    }
+
+    .right-side{
+      flex:1;
+      padding:50px 40px;
+      min-width:300px;
+    }
+
+    .right-side h2{
+      margin-bottom:25px;
+      color:#333;
+      font-size:32px;
+    }
+
+    form input,
+    form textarea{
+      width:100%;
+      padding:14px;
+      margin-bottom:18px;
+      border:1px solid #ccc;
+      border-radius:8px;
+      font-size:16px;
+      outline:none;
+      transition:0.3s;
+    }
+
+    form input:focus,
+    form textarea:focus{
+      border-color:#1877f2;
+    }
+
+    form textarea{
+      resize:none;
+      height:140px;
+    }
+
+    .btn{
+      width:100%;
+      padding:14px;
+      border:none;
+      background:#1877f2;
+      color:white;
+      font-size:18px;
+      border-radius:8px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#0f65d8;
+    }
+
+    @media(max-width:768px){
+      .contact-container{
+        flex-direction:column;
+      }
+
+      .left-side,
+      .right-side{
+        text-align:center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="contact-container">
+
+    <!-- Left Side -->
+    <div class="left-side">
+      <h1>Contact Us</h1>
+
+      <p>
+        Have any questions or want to work together?
+        Feel free to contact us anytime.
+      </p>
+
+      <div class="info">
+        <p>📧 Email: contact@example.com</p>
+        <p>📞 Phone: +92 300 1234567</p>
+        <p>📍 Location: Karachi, Pakistan</p>
+      </div>
+    </div>
+
+    <!-- Right Side -->
+    <div class="right-side">
+
+      <h2>Send Message</h2>
+
+      <form>
+
+        <input type="text" placeholder="Your Name" required />
+
+        <input type="email" placeholder="Your Email" required />
+
+        <input type="text" placeholder="Subject" required />
+
+        <textarea placeholder="Write your message..." required></textarea>
+
+        <button type="submit" class="btn">
+          Send Message
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
